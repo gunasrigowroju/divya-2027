@@ -1,0 +1,2623 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>One Minute to Midnight · 2027 — For Divyaa</title>
+  <meta name="description"
+    content="A New Year 2027 surprise gift with countdown, tear-off 2026 calendar, sealed letter, and skyline fireworks." />
+
+  <!-- Editorial serif + italic script + clean sans (graceful fallbacks offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    /* =====================================================================
+       REFERENCE-INSPIRED THEME: ROYAL INDIGO NIGHT & CHAMPAGNE GOLD
+       ===================================================================== */
+    :root {
+      --sky-top: #101944;
+      --sky-mid: #1d2d70;
+      --sky-low: #304596;
+      --sky-glow: #4e62b5;
+
+      --gold: #f4c762;
+      --gold-bright: #ffe194;
+      --gold-deep: #d49b34;
+      --ivory: #fcf9f2;
+      --ink: #26294a;
+      --coral: #ff8fa3;
+      --lavender: #c2b0ff;
+
+      --text-main: #f7f4ff;
+      --text-soft: rgba(236, 234, 255, 0.8);
+      --text-dim: rgba(215, 218, 250, 0.58);
+
+      --glass: rgba(24, 37, 94, 0.56);
+      --glass-strong: rgba(18, 29, 77, 0.78);
+      --glass-border: rgba(244, 199, 98, 0.34);
+      --glass-border-soft: rgba(255, 255, 255, 0.16);
+
+      --font-serif: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+      --font-script: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--text-main);
+      min-height: 100vh;
+      min-height: 100dvh;
+      background:
+        radial-gradient(ellipse 90% 55% at 50% 8%, rgba(92, 115, 214, 0.38), transparent 62%),
+        radial-gradient(ellipse 75% 45% at 15% 88%, rgba(78, 98, 181, 0.35), transparent 60%),
+        radial-gradient(ellipse 65% 45% at 88% 76%, rgba(164, 134, 240, 0.2), transparent 58%),
+        linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 44%, var(--sky-low) 82%, #3d4f9e 100%);
+      background-attachment: fixed;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Ambient aurora glow & twinkling stars */
+    .aurora-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .aurora-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(85px);
+      opacity: 0.34;
+      animation: auroraDrift 18s ease-in-out infinite alternate;
+    }
+
+    .aurora-orb-1 {
+      width: 380px;
+      height: 380px;
+      top: -120px;
+      left: -90px;
+      background: radial-gradient(circle, rgba(160, 134, 255, 0.7), transparent 70%);
+    }
+
+    .aurora-orb-2 {
+      width: 340px;
+      height: 340px;
+      top: 18%;
+      right: -110px;
+      background: radial-gradient(circle, rgba(255, 143, 163, 0.55), transparent 70%);
+      animation-delay: -6s;
+      animation-duration: 22s;
+    }
+
+    .aurora-orb-3 {
+      width: 360px;
+      height: 360px;
+      bottom: -110px;
+      left: 28%;
+      background: radial-gradient(circle, rgba(244, 199, 98, 0.42), transparent 70%);
+      animation-delay: -11s;
+      animation-duration: 20s;
+    }
+
+    @keyframes auroraDrift {
+      0% {
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+
+      50% {
+        transform: translate3d(28px, -22px, 0) scale(1.08);
+      }
+
+      100% {
+        transform: translate3d(-20px, 24px, 0) scale(0.95);
+      }
+    }
+
+    .stars-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .star {
+      position: absolute;
+      border-radius: 50%;
+      background: #fffdf5;
+      box-shadow: 0 0 8px rgba(255, 232, 173, 0.85);
+      animation: twinkle var(--dur, 4s) ease-in-out infinite var(--delay, 0s);
+    }
+
+    .shooting-star {
+      position: absolute;
+      width: 120px;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(255, 241, 194, 0), rgba(255, 241, 194, 0.95));
+      filter: drop-shadow(0 0 6px rgba(255, 225, 148, 0.8));
+      opacity: 0;
+      transform: rotate(28deg);
+      animation: shoot var(--shoot-dur, 9s) ease-in infinite var(--shoot-delay, 2s);
+    }
+
+    @keyframes shoot {
+
+      0%,
+      84% {
+        opacity: 0;
+        transform: translate3d(0, 0, 0) rotate(28deg) scaleX(0.6);
+      }
+
+      88% {
+        opacity: 1;
+      }
+
+      96%,
+      100% {
+        opacity: 0;
+        transform: translate3d(260px, 140px, 0) rotate(28deg) scaleX(1.1);
+      }
+    }
+
+    @keyframes twinkle {
+
+      0%,
+      100% {
+        opacity: 0.22;
+        transform: scale(0.75);
+      }
+
+      50% {
+        opacity: 0.98;
+        transform: scale(1.25);
+      }
+    }
+
+    /* Subtle floating sparkles/hearts accent */
+    .float-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .floater {
+      position: absolute;
+      bottom: -24px;
+      opacity: 0;
+      animation: floatRise var(--dur, 16s) linear infinite var(--delay, 0s);
+    }
+
+    @keyframes floatRise {
+      0% {
+        transform: translate3d(0, 0, 0) scale(0.7);
+        opacity: 0;
+      }
+
+      15% {
+        opacity: var(--op, 0.32);
+      }
+
+      85% {
+        opacity: var(--op, 0.28);
+      }
+
+      100% {
+        transform: translate3d(var(--sway, 20px), -108vh, 0) scale(1);
+        opacity: 0;
+      }
+    }
+
+    /* Fullscreen effects canvases */
+    #fireworks-canvas,
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    #fireworks-canvas {
+      z-index: 2;
+      opacity: 0;
+      transition: opacity 0.6s var(--ease-smooth);
+    }
+
+    body.mode-skyline #fireworks-canvas {
+      opacity: 1;
+    }
+
+    #confetti-canvas {
+      z-index: 60;
+    }
+
+    /* City skyline (shown on Scene 7, subtle on transitions) */
+    .skyline-wrap {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: clamp(130px, 24vh, 230px);
+      z-index: 3;
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(36px);
+      transition: opacity 0.7s var(--ease-out), transform 0.8s var(--ease-out);
+    }
+
+    body.mode-skyline .skyline-wrap {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .skyline-wrap svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Tiny top-right chapters pill */
+    .chapters-btn {
+      position: fixed;
+      top: max(14px, env(safe-area-inset-top));
+      right: max(14px, env(safe-area-inset-right));
+      z-index: 40;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(16, 25, 68, 0.62);
+      backdrop-filter: blur(12px);
+      color: var(--text-soft);
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s, border-color 0.2s, transform 0.2s;
+    }
+
+    .chapters-btn:hover,
+    .chapters-btn:focus-visible,
+    .music-btn:hover,
+    .music-btn:focus-visible {
+      background: rgba(28, 42, 102, 0.85);
+      border-color: var(--gold);
+      color: #fff;
+      transform: translateY(-1px);
+      outline: none;
+    }
+
+    /* Tiny top-left music toggle pill */
+    .music-btn {
+      position: fixed;
+      top: max(14px, env(safe-area-inset-top));
+      left: max(14px, env(safe-area-inset-left));
+      z-index: 40;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(16, 25, 68, 0.62);
+      backdrop-filter: blur(12px);
+      color: var(--text-soft);
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s, border-color 0.2s, transform 0.2s;
+    }
+
+    .music-btn.is-playing {
+      border-color: rgba(244, 199, 98, 0.55);
+      color: var(--gold-bright);
+    }
+
+    .eq-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 12px;
+    }
+
+    .eq-bars span {
+      width: 2.5px;
+      height: 4px;
+      border-radius: 99px;
+      background: currentColor;
+      transition: height 0.2s;
+    }
+
+    .music-btn.is-playing .eq-bars span:nth-child(1) {
+      animation: eqBounce 0.9s ease-in-out infinite 0s;
+    }
+
+    .music-btn.is-playing .eq-bars span:nth-child(2) {
+      animation: eqBounce 0.9s ease-in-out infinite 0.22s;
+    }
+
+    .music-btn.is-playing .eq-bars span:nth-child(3) {
+      animation: eqBounce 0.9s ease-in-out infinite 0.44s;
+    }
+
+    @keyframes eqBounce {
+
+      0%,
+      100% {
+        height: 4px;
+      }
+
+      50% {
+        height: 12px;
+      }
+    }
+
+    /* Chapters drawer / modal overlay */
+    .chapters-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(8, 12, 34, 0.72);
+      backdrop-filter: blur(10px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s var(--ease-smooth);
+    }
+
+    .chapters-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .chapters-sheet {
+      width: min(100%, 420px);
+      border-radius: 24px;
+      background: linear-gradient(160deg, rgba(28, 42, 104, 0.96), rgba(16, 24, 62, 0.98));
+      border: 1px solid rgba(244, 199, 98, 0.35);
+      box-shadow: 0 28px 64px rgba(4, 7, 24, 0.68);
+      padding: 22px 20px 18px;
+      transform: translateY(14px) scale(0.96);
+      transition: transform 0.34s var(--ease-out);
+    }
+
+    .chapters-overlay.open .chapters-sheet {
+      transform: translateY(0) scale(1);
+    }
+
+    .chapters-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .chapters-head h2 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      color: var(--gold-bright);
+    }
+
+    .icon-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      font-size: 1.15rem;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    .icon-close:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .chapters-list {
+      display: grid;
+      gap: 8px;
+    }
+
+    .chapter-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-align: left;
+      cursor: pointer;
+      transition: background 0.2s, border-color 0.2s, transform 0.2s;
+    }
+
+    .chapter-item:hover {
+      background: rgba(244, 199, 98, 0.14);
+      border-color: rgba(244, 199, 98, 0.48);
+      transform: translateX(3px);
+    }
+
+    .chapter-item.is-current {
+      border-color: var(--gold);
+      background: rgba(244, 199, 98, 0.18);
+    }
+
+    .chapter-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .chapter-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #161f4a;
+      background: rgba(244, 199, 98, 0.85);
+    }
+
+    .chapter-status {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-dim);
+    }
+
+    .chapter-item.is-opened .chapter-status {
+      color: var(--gold-bright);
+    }
+
+    /* Main stage */
+    .stage {
+      position: relative;
+      z-index: 6;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: max(54px, env(safe-area-inset-top)) 18px max(96px, env(safe-area-inset-bottom));
+    }
+
+    .scene {
+      display: none;
+      width: 100%;
+      max-width: 780px;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(18px) scale(0.985);
+    }
+
+    .scene.active {
+      display: flex;
+      animation: sceneEnter 0.56s var(--ease-out) forwards;
+    }
+
+    .scene.leaving {
+      display: flex;
+      animation: sceneExit 0.24s var(--ease-smooth) forwards;
+      pointer-events: none;
+    }
+
+    @keyframes sceneEnter {
+      from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.98);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes sceneExit {
+      from {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+
+      to {
+        opacity: 0;
+        transform: translateY(-14px) scale(0.985);
+      }
+    }
+
+    /* Typography */
+    .eyebrow-italic {
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: clamp(1.18rem, 3.2vw, 1.48rem);
+      font-weight: 500;
+      color: var(--gold-bright);
+      letter-spacing: 0.02em;
+      margin: 0 0 6px;
+      opacity: 0.94;
+    }
+
+    .eyebrow-caps {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-soft);
+      margin: 0 0 14px;
+    }
+
+    .serif-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: clamp(2.15rem, 6.8vw, 3.65rem);
+      line-height: 1.08;
+      margin: 0 0 12px;
+      color: #fff;
+      text-shadow: 0 8px 34px rgba(10, 16, 48, 0.45);
+    }
+
+    .serif-title.gold {
+      background: linear-gradient(115deg, #fff4cc 0%, #f4c762 32%, #ffe9ad 52%, #e7a93a 76%, #fff4cc 100%);
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 6px 26px rgba(244, 199, 98, 0.34));
+      animation: goldShimmer 6.5s linear infinite;
+    }
+
+    @keyframes goldShimmer {
+      0% {
+        background-position: 0% center;
+      }
+
+      100% {
+        background-position: 220% center;
+      }
+    }
+
+    .placeholder-pill {
+      display: inline;
+      padding: 1px 7px;
+      border-radius: 7px;
+      border: 1px dashed rgba(244, 199, 98, 0.58);
+      background: rgba(244, 199, 98, 0.14);
+      color: var(--gold-bright);
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+
+    .paper-sheet .placeholder-pill,
+    .letter-card .placeholder-pill {
+      color: #8c5a14;
+      background: rgba(244, 199, 98, 0.24);
+      border-color: rgba(180, 120, 28, 0.52);
+    }
+
+    /* Buttons matching reference */
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 28px;
+      border-radius: 999px;
+      border: none;
+      background: linear-gradient(180deg, #ffdf8c 0%, #f0b94b 100%);
+      color: #1f2242;
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 10px 28px rgba(244, 199, 98, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+      transition: transform 0.24s var(--ease-out), box-shadow 0.24s, filter 0.2s;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 36px rgba(244, 199, 98, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+      filter: brightness(1.03);
+    }
+
+    .btn-gold:active {
+      transform: translateY(0) scale(0.97);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(18, 29, 77, 0.5);
+      backdrop-filter: blur(10px);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s, border-color 0.2s, transform 0.2s;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.4);
+      transform: translateY(-1px);
+    }
+
+    /* =====================================================================
+       SCENE 1: INVITATION CARD ("One minute to midnight")
+       ===================================================================== */
+    .invite-card {
+      position: relative;
+      width: min(100%, 376px);
+      padding: 36px 28px 30px;
+      border-radius: 28px;
+      background: linear-gradient(170deg, rgba(46, 65, 146, 0.62) 0%, rgba(20, 32, 84, 0.78) 100%);
+      border: 1px solid rgba(244, 199, 98, 0.48);
+      box-shadow:
+        0 30px 72px rgba(6, 10, 32, 0.58),
+        0 0 42px rgba(244, 199, 98, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.24);
+      backdrop-filter: blur(18px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .invite-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 16%;
+      right: 16%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, rgba(255, 232, 166, 0.85), transparent);
+      pointer-events: none;
+    }
+
+    .clock-wrap {
+      width: 120px;
+      height: 120px;
+      margin: 6px auto 18px;
+      position: relative;
+      filter: drop-shadow(0 10px 28px rgba(244, 199, 98, 0.34));
+      animation: clockFloat 4.4s ease-in-out infinite;
+    }
+
+    @keyframes clockFloat {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-5px);
+      }
+    }
+
+    .clock-wrap svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .invite-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 6vw, 2.35rem);
+      line-height: 1.08;
+      margin: 0 0 10px;
+      color: #fff;
+    }
+
+    .invite-sub {
+      margin: 0 0 22px;
+      font-size: 0.92rem;
+      color: var(--text-soft);
+      line-height: 1.5;
+      max-width: 260px;
+    }
+
+    .invite-from {
+      margin: 16px 0 0;
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: 1.06rem;
+      color: var(--text-dim);
+    }
+
+    /* =====================================================================
+       SCENE 2: COUNTDOWN RING ("Seconds to midnight")
+       ===================================================================== */
+    .countdown-ring-wrap {
+      position: relative;
+      width: clamp(190px, 50vw, 240px);
+      height: clamp(190px, 50vw, 240px);
+      margin: 10px auto 16px;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      user-select: none;
+    }
+
+    .countdown-ring-wrap svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      transform: rotate(-90deg);
+    }
+
+    .ring-track {
+      fill: none;
+      stroke: rgba(255, 255, 255, 0.14);
+      stroke-width: 4;
+    }
+
+    .ring-progress {
+      fill: none;
+      stroke: url(#goldRingGrad);
+      stroke-width: 4.5;
+      stroke-linecap: round;
+      transition: stroke-dashoffset 0.92s linear;
+      filter: drop-shadow(0 0 10px rgba(244, 199, 98, 0.55));
+    }
+
+    .countdown-num {
+      font-family: var(--font-serif);
+      font-size: clamp(5rem, 16vw, 6.8rem);
+      font-weight: 700;
+      line-height: 1;
+      color: var(--gold-bright);
+      text-shadow: 0 0 36px rgba(244, 199, 98, 0.5);
+      transition: transform 0.25s var(--ease-out);
+    }
+
+    .countdown-num.pop {
+      animation: numPop 0.45s var(--ease-out);
+    }
+
+    @keyframes numPop {
+      0% {
+        transform: scale(1.22);
+        opacity: 0.7;
+      }
+
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    .countdown-hint {
+      font-size: 0.78rem;
+      color: var(--text-dim);
+      margin-top: 6px;
+      cursor: pointer;
+    }
+
+    /* =====================================================================
+       SCENE 3: MIDNIGHT REVEAL ("Happy New Year 2027")
+       ===================================================================== */
+    .reveal-title {
+      font-size: clamp(2.45rem, 8.2vw, 4.35rem);
+      max-width: 680px;
+    }
+
+    .reveal-message {
+      max-width: 520px;
+      margin: 10px auto 6px;
+      font-size: clamp(1rem, 2.8vw, 1.14rem);
+      line-height: 1.7;
+      color: var(--text-soft);
+      white-space: pre-wrap;
+    }
+
+    .reveal-sign {
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: 1.48rem;
+      color: var(--gold-bright);
+      margin: 8px 0 24px;
+    }
+
+    /* =====================================================================
+       SCENE 4: TEAR-OFF 2026 CALENDAR DECK ("Your 2026, in moments")
+       ===================================================================== */
+    .calendar-stage {
+      position: relative;
+      width: min(100%, 340px);
+      height: 365px;
+      margin: 14px auto 20px;
+      perspective: 1200px;
+      touch-action: pan-y;
+    }
+
+    .calendar-end-card {
+      position: absolute;
+      inset: 0;
+      border-radius: 18px;
+      background: linear-gradient(160deg, rgba(35, 51, 118, 0.78), rgba(18, 28, 74, 0.88));
+      border: 1px dashed rgba(244, 199, 98, 0.48);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+      text-align: center;
+      gap: 12px;
+    }
+
+    .calendar-end-card h3 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.7rem;
+      color: var(--gold-bright);
+    }
+
+    .calendar-end-card p {
+      margin: 0;
+      color: var(--text-soft);
+      font-size: 0.92rem;
+    }
+
+    .paper-sheet {
+      position: absolute;
+      inset: 0;
+      border-radius: 16px;
+      background: linear-gradient(180deg, #fffdf9 0%, #f6efe2 100%);
+      color: var(--ink);
+      box-shadow: 0 22px 48px rgba(6, 10, 32, 0.46), 0 2px 0 rgba(0, 0, 0, 0.08);
+      padding: 28px 16px 18px;
+      display: flex;
+      flex-direction: column;
+      transform-origin: top center;
+      transition: transform 0.62s var(--ease-out), opacity 0.48s var(--ease-smooth);
+      user-select: none;
+    }
+
+    /* Spiral binder rings along the top of each tear-off calendar sheet */
+    .paper-rings {
+      position: absolute;
+      top: -9px;
+      left: 22px;
+      right: 22px;
+      display: flex;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+
+    .paper-ring {
+      width: 11px;
+      height: 22px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #c9d0ec, #f8f9ff 48%, #9aa5cf);
+      box-shadow: 0 2px 4px rgba(16, 22, 56, 0.36);
+    }
+
+    .paper-month-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #6b7198;
+      margin-bottom: 10px;
+      padding: 0 2px;
+    }
+
+    .paper-photo {
+      position: relative;
+      flex: 1;
+      min-height: 205px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1.5px dashed rgba(48, 69, 150, 0.35);
+      background: linear-gradient(145deg, #eef1fb, #e2e6f7);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 14px;
+      gap: 6px;
+      color: #4f5782;
+      cursor: pointer;
+    }
+
+    .paper-photo.has-photo {
+      border-style: solid;
+      border-color: rgba(48, 69, 150, 0.14);
+      padding: 0;
+    }
+
+    .paper-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .paper-photo-label {
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: #2f3866;
+    }
+
+    .paper-photo-hint {
+      font-size: 0.72rem;
+      color: #6d759c;
+      max-width: 220px;
+    }
+
+    .paper-caption {
+      margin: 12px 0 0;
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: 1.24rem;
+      font-weight: 600;
+      color: #2c3158;
+      line-height: 1.28;
+      min-height: 1.5em;
+    }
+
+    .paper-sheet.torn-out {
+      transform: translate3d(135%, 18%, 0) rotate(22deg) !important;
+      opacity: 0 !important;
+      pointer-events: none;
+    }
+
+    .paper-sheet.torn-out-left {
+      transform: translate3d(-135%, 18%, 0) rotate(-22deg) !important;
+      opacity: 0 !important;
+      pointer-events: none;
+    }
+
+    .deck-controls {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .deck-hint {
+      font-size: 0.76rem;
+      color: var(--text-dim);
+      margin: 0;
+    }
+
+    /* Simple photo lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 95;
+      background: rgba(8, 12, 34, 0.88);
+      backdrop-filter: blur(10px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s;
+    }
+
+    .lightbox.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .lightbox-inner {
+      max-width: min(92vw, 760px);
+      max-height: 86vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lightbox img {
+      max-width: 100%;
+      max-height: 74vh;
+      border-radius: 14px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    .lightbox p {
+      margin: 0;
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: 1.3rem;
+      color: var(--gold-bright);
+    }
+
+    /* =====================================================================
+       SCENE 5: SEALED ENVELOPE ("The first letter of 2027")
+       ===================================================================== */
+    .envelope-wrap {
+      position: relative;
+      width: min(100%, 330px);
+      height: 196px;
+      margin: 10px auto 18px;
+      cursor: pointer;
+      perspective: 1000px;
+      transition: transform 0.3s var(--ease-out);
+    }
+
+    .envelope-wrap:hover:not(.is-open) {
+      transform: translateY(-4px);
+    }
+
+    .env-back {
+      position: absolute;
+      inset: 0;
+      border-radius: 14px;
+      background: linear-gradient(155deg, #3554d1, #22389c);
+      box-shadow: 0 20px 46px rgba(6, 10, 32, 0.55);
+    }
+
+    .env-inner-letter {
+      position: absolute;
+      left: 7%;
+      right: 7%;
+      bottom: 12px;
+      height: 82%;
+      border-radius: 8px;
+      background: var(--ivory);
+      z-index: 2;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding-top: 18px;
+      color: #48507d;
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: 1.25rem;
+      box-shadow: 0 6px 16px rgba(10, 14, 42, 0.25);
+      transition: transform 0.65s var(--ease-out) 0.16s;
+    }
+
+    .envelope-wrap.is-open .env-inner-letter {
+      transform: translateY(-42px);
+    }
+
+    .env-pocket {
+      position: absolute;
+      inset: 0;
+      border-radius: 14px;
+      z-index: 3;
+      pointer-events: none;
+      background:
+        linear-gradient(152deg, transparent 49.5%, #3d5ee0 50%) 0 0 / 50% 100% no-repeat,
+        linear-gradient(-152deg, transparent 49.5%, #2f4cc4 50%) 100% 0 / 50% 100% no-repeat;
+    }
+
+    .env-bottom {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 58%;
+      border-bottom-left-radius: 14px;
+      border-bottom-right-radius: 14px;
+      background: linear-gradient(180deg, #4364ea, #2a46bf);
+      clip-path: polygon(0 100%, 50% 18%, 100% 100%);
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    .env-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 58%;
+      border-top-left-radius: 14px;
+      border-top-right-radius: 14px;
+      background: linear-gradient(180deg, #e7ecff, #c9d5ff);
+      clip-path: polygon(0 0, 50% 94%, 100% 0);
+      transform-origin: top center;
+      transition: transform 0.62s var(--ease-out), z-index 0.1s linear 0.18s;
+      z-index: 5;
+      filter: drop-shadow(0 6px 8px rgba(10, 16, 48, 0.25));
+    }
+
+    .envelope-wrap.is-open .env-flap {
+      transform: rotateX(176deg);
+      z-index: 1;
+    }
+
+    .env-seal {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -44%);
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 32% 28%, #ffe7a3, #eab23f 72%, #c98f22 100%);
+      border: 2px solid rgba(255, 255, 255, 0.75);
+      box-shadow: 0 8px 24px rgba(8, 12, 34, 0.45), 0 0 18px rgba(244, 199, 98, 0.4);
+      display: grid;
+      place-items: center;
+      color: #20254a;
+      z-index: 6;
+      transition: transform 0.36s var(--ease-out), opacity 0.28s;
+      animation: sealPulse 2.8s ease-in-out infinite;
+    }
+
+    @keyframes sealPulse {
+
+      0%,
+      100% {
+        box-shadow: 0 8px 24px rgba(8, 12, 34, 0.45), 0 0 16px rgba(244, 199, 98, 0.35);
+      }
+
+      50% {
+        box-shadow: 0 8px 28px rgba(8, 12, 34, 0.45), 0 0 28px rgba(244, 199, 98, 0.65);
+      }
+    }
+
+    .envelope-wrap.is-open .env-seal {
+      transform: translate(-50%, -44%) scale(0.35);
+      opacity: 0;
+      pointer-events: none;
+      animation: none;
+    }
+
+    .letter-card {
+      width: min(100%, 580px);
+      text-align: left;
+      border-radius: 18px;
+      background:
+        repeating-linear-gradient(to bottom,
+          transparent 0px,
+          transparent 31px,
+          rgba(78, 98, 181, 0.08) 31px,
+          rgba(78, 98, 181, 0.08) 32px),
+        linear-gradient(175deg, #fffdf9 0%, #f8f1e4 100%);
+      color: var(--ink);
+      box-shadow: 0 26px 62px rgba(6, 10, 32, 0.58), inset 0 0 0 1px rgba(244, 199, 98, 0.36);
+      padding: 0 28px;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transform: translateY(-16px) scale(0.97);
+      transition: max-height 0.72s var(--ease-out), padding 0.44s var(--ease-out), opacity 0.46s var(--ease-smooth), transform 0.54s var(--ease-out);
+      margin: 0 auto;
+    }
+
+    .letter-card.is-open {
+      max-height: 2400px;
+      padding: clamp(22px, 5vw, 34px) clamp(20px, 5vw, 34px);
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      margin-bottom: 18px;
+    }
+
+    .letter-salutation {
+      margin: 0 0 12px;
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: clamp(1.45rem, 4vw, 1.78rem);
+      font-weight: 600;
+      color: #2d44a8;
+    }
+
+    .letter-body {
+      margin: 0 0 18px;
+      font-size: clamp(0.96rem, 2.5vw, 1.04rem);
+      line-height: 1.82;
+      color: #34385c;
+      white-space: pre-wrap;
+    }
+
+    .letter-sign {
+      margin: 0;
+      text-align: right;
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: 1.48rem;
+      font-weight: 600;
+      color: #9e7322;
+    }
+
+    .letter-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    /* =====================================================================
+       SCENE 7: SKYLINE FINALE ("Cheers to 2027")
+       ===================================================================== */
+    .finale-scene {
+      justify-content: flex-start;
+      padding-bottom: clamp(120px, 22vh, 210px);
+    }
+
+    body.mode-skyline {
+      cursor: crosshair;
+    }
+
+    body.mode-skyline button,
+    body.mode-skyline .bottom-nav {
+      cursor: default;
+    }
+
+    body.mode-skyline button {
+      cursor: pointer;
+    }
+
+    .finale-title {
+      font-size: clamp(2.5rem, 8.6vw, 4.4rem);
+      margin-bottom: 10px;
+    }
+
+    .finale-wish {
+      max-width: 520px;
+      margin: 0 auto 6px;
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: clamp(1.26rem, 3.6vw, 1.56rem);
+      line-height: 1.48;
+      color: #fff;
+      text-shadow: 0 2px 14px rgba(10, 14, 42, 0.75);
+    }
+
+    .finale-sign {
+      margin: 4px 0 22px;
+      font-family: var(--font-script);
+      font-style: italic;
+      font-size: 1.28rem;
+      color: var(--gold-bright);
+    }
+
+    .finale-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* =====================================================================
+       BOTTOM FLOATING PILL STEPPER (matching the reference video)
+       ===================================================================== */
+    .bottom-nav {
+      position: fixed;
+      left: 50%;
+      bottom: max(18px, env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      z-index: 45;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(16, 25, 68, 0.68);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 12px 32px rgba(5, 8, 28, 0.45);
+    }
+
+    .nav-arrow {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text-main);
+      font-size: 1rem;
+      line-height: 1;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: background 0.2s, opacity 0.2s, transform 0.2s;
+    }
+
+    .nav-arrow:hover:not(:disabled) {
+      background: rgba(244, 199, 98, 0.26);
+      transform: scale(1.06);
+    }
+
+    .nav-arrow:disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+
+    .step-dots {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 0 2px;
+    }
+
+    .step-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      border: none;
+      padding: 0;
+      background: rgba(255, 255, 255, 0.26);
+      cursor: pointer;
+      transition: width 0.3s var(--ease-out), background 0.3s, box-shadow 0.3s;
+    }
+
+    .step-dot.is-opened {
+      background: rgba(244, 199, 98, 0.52);
+    }
+
+    .step-dot.is-current {
+      width: 24px;
+      background: var(--gold);
+      box-shadow: 0 0 10px rgba(244, 199, 98, 0.7);
+    }
+
+    /* Respect reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.14ms !important;
+      }
+
+      .floater {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Starry indigo night backdrop -->
+  <div class="aurora-layer" aria-hidden="true">
+    <div class="aurora-orb aurora-orb-1"></div>
+    <div class="aurora-orb aurora-orb-2"></div>
+    <div class="aurora-orb aurora-orb-3"></div>
+  </div>
+  <div class="stars-layer" id="stars-layer" aria-hidden="true"></div>
+  <div class="float-layer" id="float-layer" aria-hidden="true"></div>
+
+  <!-- Full-screen fireworks (Scene 7) & confetti (Scenes 2, 3, 5) -->
+  <canvas id="fireworks-canvas" aria-hidden="true"></canvas>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Layered city skyline silhouette (Scene 7) -->
+  <div class="skyline-wrap" id="skyline-wrap" aria-hidden="true"></div>
+
+  <!-- Background music -->
+  <audio id="bg-music" src="love_me_like_i_do.mp4" loop preload="auto"></audio>
+  <button type="button" class="music-btn" id="music-btn" aria-pressed="false" aria-label="Toggle background music">
+    <span class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    <span id="music-label">Play music</span>
+  </button>
+
+  <!-- Top-right quick chapter menu (shows opened progress) -->
+  <button type="button" class="chapters-btn" id="chapters-btn" aria-haspopup="dialog" aria-controls="chapters-overlay">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="3" y="3" width="7" height="7" rx="1" />
+      <rect x="14" y="3" width="7" height="7" rx="1" />
+      <rect x="3" y="14" width="7" height="7" rx="1" />
+      <rect x="14" y="14" width="7" height="7" rx="1" />
+    </svg>
+    <span id="chapters-count">1 / 6</span>
+  </button>
+
+  <!-- Chapters Drawer Modal -->
+  <div class="chapters-overlay" id="chapters-overlay" role="dialog" aria-modal="true" aria-label="Chapters">
+    <div class="chapters-sheet">
+      <div class="chapters-head">
+        <h2>Gift Chapters</h2>
+        <button type="button" class="icon-close" id="chapters-close" aria-label="Close chapters">&times;</button>
+      </div>
+      <div class="chapters-list" id="chapters-list"></div>
+      <div
+        style="display:flex; justify-content:space-between; align-items:center; margin-top:14px; font-size:0.78rem; color:var(--text-dim);">
+        <span id="chapters-progress-note">1 of 6 opened</span>
+        <button type="button" id="reset-progress-btn"
+          style="background:none;border:none;color:var(--gold-bright);cursor:pointer;font-weight:600;font-size:0.78rem;">Reset
+          progress</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Stage -->
+  <main class="stage">
+    <!-- ===============================================================
+         SCENE 1: INVITATION ("One minute to midnight")
+         =============================================================== -->
+    <section class="scene active" id="scene-0" aria-label="Invitation">
+      <div class="invite-card">
+        <p class="eyebrow-italic" id="invite-for">for Divyaa</p>
+        <p class="eyebrow-caps">YOU ARE INVITED</p>
+
+        <!-- Minimalist analog clock with gold rim -->
+        <div class="clock-wrap" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <defs>
+              <linearGradient id="clockRim" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ffe7a4" />
+                <stop offset="50%" stop-color="#e9b245" />
+                <stop offset="100%" stop-color="#c98e25" />
+              </linearGradient>
+            </defs>
+            <circle cx="60" cy="60" r="54" fill="none" stroke="url(#clockRim)" stroke-width="5" />
+            <circle cx="60" cy="60" r="49" fill="#fdfaf3" />
+            <!-- 12 hour ticks -->
+            <g stroke="#c6a256" stroke-width="2.2" stroke-linecap="round">
+              <line x1="60" y1="18" x2="60" y2="25" />
+              <line x1="60" y1="95" x2="60" y2="102" />
+              <line x1="18" y1="60" x2="25" y2="60" />
+              <line x1="95" y1="60" x2="102" y2="60" />
+              <line x1="81" y1="23.6" x2="78" y2="28.8" />
+              <line x1="96.4" y1="39" x2="91.2" y2="42" />
+              <line x1="96.4" y1="81" x2="91.2" y2="78" />
+              <line x1="81" y1="96.4" x2="78" y2="91.2" />
+              <line x1="39" y1="96.4" x2="42" y2="91.2" />
+              <line x1="23.6" y1="81" x2="28.8" y2="78" />
+              <line x1="23.6" y1="39" x2="28.8" y2="42" />
+              <line x1="39" y1="23.6" x2="42" y2="28.8" />
+            </g>
+            <!-- Hour & minute hands pointing near midnight -->
+            <line id="clock-hour" x1="60" y1="60" x2="60" y2="33" stroke="#2d345c" stroke-width="3.6"
+              stroke-linecap="round" />
+            <line id="clock-min" x1="60" y1="60" x2="54" y2="23" stroke="#2d345c" stroke-width="2.6"
+              stroke-linecap="round" />
+            <!-- Gold second hand -->
+            <line id="clock-sec" x1="60" y1="64" x2="60" y2="21" stroke="#df9e2d" stroke-width="1.8"
+              stroke-linecap="round" />
+            <circle cx="60" cy="60" r="3.6" fill="#df9e2d" />
+          </svg>
+        </div>
+
+        <h1 class="invite-title">One minute<br />to midnight</h1>
+        <p class="invite-sub">A little celebration for 2027, and you are the guest of honour.</p>
+
+        <button type="button" class="btn-gold" id="start-countdown-btn">Start the countdown</button>
+        <p class="invite-from" id="invite-from">from Gunaa, with love</p>
+      </div>
+    </section>
+
+    <!-- ===============================================================
+         SCENE 2: COUNTDOWN RING ("Seconds to midnight")
+         =============================================================== -->
+    <section class="scene" id="scene-1" aria-label="Countdown">
+      <p class="eyebrow-italic">2027 is almost here</p>
+
+      <div class="countdown-ring-wrap" id="countdown-tap" role="button" tabindex="0"
+        aria-label="Countdown to midnight, tap to hurry">
+        <svg viewBox="0 0 220 220">
+          <defs>
+            <linearGradient id="goldRingGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#fff0bc" />
+              <stop offset="100%" stop-color="#e5aa3b" />
+            </linearGradient>
+          </defs>
+          <circle class="ring-track" cx="110" cy="110" r="98" />
+          <circle class="ring-progress" id="ring-progress" cx="110" cy="110" r="98" stroke-dasharray="615.75"
+            stroke-dashoffset="0" />
+        </svg>
+        <span class="countdown-num" id="countdown-num">6</span>
+      </div>
+
+      <p class="eyebrow-caps" style="margin-bottom: 4px;">SECONDS TO MIDNIGHT</p>
+      <p class="countdown-hint" id="countdown-skip-hint">tap to hurry</p>
+    </section>
+
+    <!-- ===============================================================
+         SCENE 3: MIDNIGHT REVEAL & THANK YOU
+         =============================================================== -->
+    <section class="scene" id="scene-2" aria-label="Midnight Reveal">
+      <p class="eyebrow-italic">it is midnight!</p>
+      <h1 class="serif-title gold reveal-title" id="reveal-title">
+        Happy New Year<br />2027, Divyaa!
+      </h1>
+
+      <p class="reveal-message" id="reveal-thankyou">
+        <span class="placeholder-pill">[your thank-you message]</span>
+      </p>
+      <p class="reveal-sign" id="reveal-sign">With love, Gunaa</p>
+
+      <button type="button" class="btn-gold" data-go="3">Keep going</button>
+    </section>
+
+    <!-- ===============================================================
+         SCENE 4: TEAR-OFF CALENDAR DECK ("Your 2026, in moments")
+         =============================================================== -->
+    <section class="scene" id="scene-3" aria-label="Your 2026 in moments">
+      <p class="eyebrow-italic">one page at a time</p>
+      <h1 class="serif-title">Your 2026, in moments</h1>
+
+      <div class="calendar-stage" id="calendar-stage">
+        <div class="calendar-end-card">
+          <h3>Every moment saved</h3>
+          <p>Ready to flip into 2027?</p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-top:6px;">
+            <button type="button" class="btn-ghost" id="rewind-deck-btn"
+              style="padding:9px 18px; font-size:0.84rem;">Rewind pages</button>
+            <button type="button" class="btn-gold" data-go="4" style="padding:10px 22px; font-size:0.86rem;">Keep
+              going</button>
+          </div>
+        </div>
+        <!-- Calendar pages rendered from GIFT_DATA.memories -->
+      </div>
+
+      <div class="deck-controls" id="deck-controls">
+        <button type="button" class="btn-gold" id="tear-page-btn">Tear off a page</button>
+        <p class="deck-hint">or swipe it away &middot; tap a photo to see it big</p>
+      </div>
+    </section>
+
+    <!-- ===============================================================
+         SCENE 5: SEALED ENVELOPE ("The first letter of 2027")
+         =============================================================== -->
+    <section class="scene" id="scene-4" aria-label="The first letter of 2027">
+      <p class="eyebrow-italic" id="letter-eyebrow">it is from Gunaa</p>
+      <h1 class="serif-title">The first letter of 2027</h1>
+
+      <div class="envelope-wrap" id="envelope" role="button" tabindex="0" aria-expanded="false"
+        aria-label="Open envelope to read your letter">
+        <div class="env-back"></div>
+        <div class="env-inner-letter" aria-hidden="true">Dear You</div>
+        <div class="env-pocket"></div>
+        <div class="env-bottom"></div>
+        <div class="env-flap"></div>
+        <div class="env-seal" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+          </svg>
+        </div>
+      </div>
+
+      <article class="letter-card" id="letter-card" aria-hidden="true">
+        <h2 class="letter-salutation" id="letter-salutation">Dear Divyaa,</h2>
+        <p class="letter-body" id="letter-body"><span class="placeholder-pill">[your letter]</span></p>
+        <p class="letter-sign" id="letter-sign">With love, Gunaa</p>
+      </article>
+
+      <div class="letter-actions">
+        <button type="button" class="btn-ghost" id="toggle-letter-btn">Open envelope</button>
+        <button type="button" class="btn-gold" data-go="5">Keep going</button>
+      </div>
+    </section>
+
+    <!-- ===============================================================
+         SCENE 6: SKYLINE & FIREWORKS ("Cheers to 2027")
+         =============================================================== -->
+    <section class="scene finale-scene" id="scene-5" aria-label="Cheers to 2027">
+      <p class="eyebrow-italic">tap the sky</p>
+      <h1 class="serif-title gold finale-title" id="finale-title">
+        Cheers to<br />2027, Divyaa!
+      </h1>
+
+      <p class="finale-wish" id="finale-wish"><span class="placeholder-pill">[your wish]</span>.</p>
+      <p class="finale-sign" id="finale-sign">With love, Gunaa</p>
+
+      <div class="finale-actions">
+        <button type="button" class="btn-gold" id="finale-burst-btn">Launch fireworks</button>
+        <button type="button" class="btn-ghost" data-go="0">Watch it again</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bottom floating pill stepper (mirrors reference video) -->
+  <nav class="bottom-nav" aria-label="Chapter navigation">
+    <button type="button" class="nav-arrow" id="prev-btn" aria-label="Previous chapter">&lsaquo;</button>
+    <div class="step-dots" id="step-dots"></div>
+    <button type="button" class="nav-arrow" id="next-btn" aria-label="Next chapter">&rsaquo;</button>
+  </nav>
+
+  <!-- Photo lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption"></p>
+      <button type="button" class="btn-ghost" id="lightbox-close" style="padding:8px 20px;">Close</button>
+    </div>
+  </div>
+
+  <script>
+    /* =====================================================================
+       ★ CUSTOMIZE EVERYTHING HERE ★
+       Replace the bracketed placeholders with your own words and photos.
+       For photos, use:
+         - A relative filename in the same folder (e.g. "photo1.jpg")
+         - An image URL (e.g. "https://...")
+         - A base64 data URI ("data:image/jpeg;base64,...") to keep 1 file
+       Leave photo as "" to keep the clearly marked placeholder slot.
+       ===================================================================== */
+    const GIFT_DATA = {
+      recipientName: "Divyaa",
+      yourName: "Gunaa",
+
+      // Scene 2 countdown duration (in seconds)
+      countdownSeconds: 6,
+
+      // Scene 3: Thank-you message at midnight
+      thankYouMessage: "Thank you for filling my 2026 with warmth, laughter, and the kind of friendship that makes every year more beautiful.",
+
+      // Scene 4: Tear-off 2026 calendar deck (add or remove items freely)
+      memories: [
+        {
+          month: "[may 2025]",
+          text: "Forever My Comfort Person 🫂",
+          photo: "photo-1.jpg",
+          photoLabel: "",
+
+        },
+        {
+          month: "[Jan 2025]",
+          text: "[A Memory Worth Keeping]",
+          photo: "photo-2.jpg",
+          photoLabel: " ",
+
+        },
+        {
+          month: "[Jan 26]",
+          text: "[o Be Continued... ♾️]",
+          photo: "photo-4.png",
+          photoLabel: "T",
+        }
+      ],
+
+      // Scene 5: The first letter of 2027
+      letterTitle: "To MY Divya ❤️",
+      letter: `Dear Divya,
+
+I don't even know where to start! 😂 First of all, thank you for being you. In our trio, you're definitely the most straightforward and funny person. Your way of talking, your funny comments and the way you express things always make me laugh. Honestly, our trio wouldn't be the same without you.
+
+One thing I've noticed about you is that whenever you go somewhere, you always look for something to buy for me. You may not realise it, but I really love that little habit of yours. And coming to the handkerchief, I know embroidery isn't something you already knew, but you still tried to learn it, bought all the stuff and made an effort just for me. That honestly made me so happy. It's not just about the handkerchief; it's about the thought and effort you put into doing something for me. I'll always cherish that. ❤️
+
+Thank you for listening to all my silly बातें, random stories and nonstop talks. 😂 Thanks for never making me feel like I'm talking too much. I really enjoy sharing even the smallest things with you. These little moments and efforts are what make our friendship special.
+
+I'm really happy to have you as a part of my life. I hope we continue making more memories, laughing at silly things and annoying each other just like we always do.
+
+And finally, Happy New Year 2027! ❤️ I wish this year brings you lots of happiness, success, new experiences and everything your heart wishes for. Keep smiling, keep being your straightforward and funny self, and never lose that beautiful little habit of thinking about the people you love.
+
+Love you, Divya! Let's make more crazy memories together this year. 🫂❤️`,
+
+      // Scene 6: Skyline finale wish
+      newYearWish: "And finally, Happy New Year 2027, Divya! ❤️ May this new chapter bring you unexpected happiness, exciting opportunities, peaceful days, and moments that turn into your favourite memories. I hope you achieve everything you've been working towards and find happiness even in the smallest things. May every new day give you something beautiful to look forward to. Keep shining in your own way, and remember that you deserve all the good things life has to offer. Let's make 2027 another unforgettable year! 🥹✨"
+    };
+
+    const CHAPTERS = [
+      "One minute to midnight",
+      "Countdown",
+      "Happy New Year & Thank You",
+      "Your 2026, in moments",
+      "The first letter of 2027",
+      "Cheers to 2027"
+    ];
+
+    /* =====================================================================
+       HELPERS
+       ===================================================================== */
+    function isPlaceholder(str) {
+      return /^\[.*\]$/.test(String(str || "").trim());
+    }
+
+    function appendTextOrPlaceholder(parent, text) {
+      if (isPlaceholder(text)) {
+        const span = document.createElement("span");
+        span.className = "placeholder-pill";
+        span.textContent = text;
+        parent.appendChild(span);
+      } else {
+        parent.appendChild(document.createTextNode(text));
+      }
+    }
+
+    /* =====================================================================
+       HYDRATE ALL SCENES FROM GIFT_DATA
+       ===================================================================== */
+    function hydrateContent() {
+      const rName = GIFT_DATA.recipientName;
+      const yName = GIFT_DATA.yourName;
+
+      document.title = `One Minute to Midnight · 2027 — For ${rName}`;
+
+      // Scene 1: Invitation
+      document.getElementById("invite-for").textContent = `for ${rName}`;
+      document.getElementById("invite-from").textContent = `from ${yName}, with love`;
+
+      // Scene 3: Reveal & Thank You
+      const rTitle = document.getElementById("reveal-title");
+      rTitle.textContent = "";
+      rTitle.append("Happy New Year", document.createElement("br"), `2027, ${rName}!`);
+
+      const rThank = document.getElementById("reveal-thankyou");
+      rThank.textContent = "";
+      appendTextOrPlaceholder(rThank, GIFT_DATA.thankYouMessage);
+      document.getElementById("reveal-sign").textContent = `With love, ${yName}`;
+
+      // Scene 4: Calendar deck
+      buildCalendarDeck();
+
+      // Scene 5: Letter
+      document.getElementById("letter-eyebrow").textContent = `it is from ${yName}`;
+      document.getElementById("letter-salutation").textContent = GIFT_DATA.letterTitle || `Dear ${rName},`;
+      const lBody = document.getElementById("letter-body");
+      lBody.textContent = "";
+      appendTextOrPlaceholder(lBody, GIFT_DATA.letter);
+      document.getElementById("letter-sign").textContent = `With love, ${yName}`;
+
+      // Scene 6: Finale
+      const fTitle = document.getElementById("finale-title");
+      fTitle.textContent = "";
+      fTitle.append("Cheers to", document.createElement("br"), `2027, ${rName}!`);
+
+      const fWish = document.getElementById("finale-wish");
+      fWish.textContent = "";
+      appendTextOrPlaceholder(fWish, GIFT_DATA.newYearWish);
+      document.getElementById("finale-sign").textContent = `With love, ${yName}`;
+    }
+
+    /* =====================================================================
+       AMBIENT STARS, SPARKLES & CITY SKYLINE SVG
+       ===================================================================== */
+    function initStars() {
+      const layer = document.getElementById("stars-layer");
+      const count = window.innerWidth < 600 ? 42 : 76;
+      for (let i = 0; i < count; i++) {
+        const s = document.createElement("span");
+        s.className = "star";
+        const size = (Math.random() * 2.1 + 0.9).toFixed(2);
+        s.style.width = `${size}px`;
+        s.style.height = `${size}px`;
+        s.style.left = `${(Math.random() * 100).toFixed(2)}%`;
+        s.style.top = `${(Math.random() * 88).toFixed(2)}%`;
+        s.style.setProperty("--dur", `${(Math.random() * 3.8 + 2.4).toFixed(2)}s`);
+        s.style.setProperty("--delay", `${(Math.random() * 5).toFixed(2)}s`);
+        layer.appendChild(s);
+      }
+
+      // Delicate shooting stars
+      for (let i = 0; i < 3; i++) {
+        const sh = document.createElement("span");
+        sh.className = "shooting-star";
+        sh.style.left = `${(10 + i * 28).toFixed(0)}%`;
+        sh.style.top = `${(8 + i * 11).toFixed(0)}%`;
+        sh.style.setProperty("--shoot-dur", `${(9 + i * 4).toFixed(1)}s`);
+        sh.style.setProperty("--shoot-delay", `${(i * 3.4).toFixed(1)}s`);
+        layer.appendChild(sh);
+      }
+
+      const floatLayer = document.getElementById("float-layer");
+      const floatCount = window.innerWidth < 600 ? 8 : 13;
+      const colors = ["#ffe194", "#ff9eb1", "#c2b0ff"];
+      for (let i = 0; i < floatCount; i++) {
+        const f = document.createElement("span");
+        f.className = "floater";
+        const sz = Math.round(Math.random() * 9 + 7);
+        const col = colors[i % colors.length];
+        f.style.left = `${(Math.random() * 94 + 3).toFixed(1)}%`;
+        f.style.setProperty("--dur", `${(Math.random() * 10 + 13).toFixed(1)}s`);
+        f.style.setProperty("--delay", `${(-Math.random() * 20).toFixed(1)}s`);
+        f.style.setProperty("--sway", `${(Math.random() * 36 - 18).toFixed(0)}px`);
+        f.style.setProperty("--op", `${(Math.random() * 0.2 + 0.14).toFixed(2)}`);
+        f.innerHTML = `<svg width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="${col}"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>`;
+        floatLayer.appendChild(f);
+      }
+    }
+
+    function buildSkyline() {
+      const wrap = document.getElementById("skyline-wrap");
+      const W = 1440;
+      const H = 220;
+      let backSvg = "";
+      let frontSvg = "";
+      let windowsSvg = "";
+
+      // Back horizon silhouette
+      const backBuildings = [
+        [0, 128, 70], [66, 102, 54], [116, 134, 80], [190, 84, 58], [244, 118, 72],
+        [312, 92, 62], [370, 126, 74], [440, 74, 50], [486, 112, 86], [568, 96, 62],
+        [626, 130, 84], [706, 68, 46], [748, 106, 74], [818, 86, 58], [872, 122, 80],
+        [948, 94, 62], [1006, 132, 76], [1078, 78, 52], [1126, 110, 78], [1200, 88, 60],
+        [1256, 120, 84], [1336, 98, 56], [1388, 126, 60]
+      ];
+      backBuildings.forEach(([x, y, w]) => {
+        backSvg += `<rect x="${x}" y="${y}" width="${w}" height="${H - y}" rx="2" fill="#233275" opacity="0.72"/>`;
+      });
+
+      // Front iconic city silhouette + warm lit windows
+      const frontBuildings = [
+        [0, 148, 58], [54, 112, 68], [118, 142, 48], [162, 94, 62], [220, 130, 76],
+        [292, 152, 52], [340, 104, 66], [402, 138, 78], [476, 118, 56], [528, 146, 86],
+        [610, 108, 64], [670, 136, 58], [724, 98, 72], [792, 144, 64], [852, 116, 68],
+        [916, 140, 74], [986, 86, 54], [1036, 126, 76], [1108, 148, 62], [1166, 106, 68],
+        [1230, 134, 72], [1298, 102, 66], [1360, 132, 86]
+      ];
+
+      frontBuildings.forEach(([x, y, w], idx) => {
+        frontSvg += `<rect x="${x}" y="${y}" width="${w}" height="${H - y}" rx="2" fill="#131c4c"/>`;
+        // Spire on select tall buildings
+        if (idx === 3 || idx === 12 || idx === 16) {
+          const sx = x + w / 2;
+          frontSvg += `<rect x="${sx - 2}" y="${y - 26}" width="4" height="26" fill="#131c4c"/>`;
+          frontSvg += `<circle cx="${sx}" cy="${y - 28}" r="2.2" fill="#ffe194" opacity="0.85"/>`;
+        }
+        // Subtle warm golden windows
+        const cols = Math.floor((w - 14) / 11);
+        const rows = Math.floor((H - y - 16) / 14);
+        for (let r = 0; r < rows; r++) {
+          for (let c = 0; c < cols; c++) {
+            const seed = (idx * 37 + r * 17 + c * 13) % 10;
+            if (seed < 4) {
+              const wx = x + 9 + c * 11;
+              const wy = y + 10 + r * 14;
+              const op = seed === 0 ? 0.92 : seed === 1 ? 0.68 : 0.42;
+              const fill = seed === 3 ? "#b8c7ff" : "#ffe29a";
+              windowsSvg += `<rect x="${wx}" y="${wy}" width="5" height="6.5" rx="1" fill="${fill}" opacity="${op}"/>`;
+            }
+          }
+        }
+      });
+
+      wrap.innerHTML = `
+        <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMax slice">
+          <defs>
+            <linearGradient id="skyHorizonGlow" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#6979cb" stop-opacity="0"/>
+              <stop offset="100%" stop-color="#5d6ec2" stop-opacity="0.34"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="${W}" height="${H}" fill="url(#skyHorizonGlow)"/>
+          ${backSvg}
+          ${frontSvg}
+          ${windowsSvg}
+        </svg>`;
+    }
+
+    /* =====================================================================
+       SCENE 1: SUBTLE TICKING CLOCK HAND
+       ===================================================================== */
+    function initClock() {
+      const secHand = document.getElementById("clock-sec");
+      let secAngle = 0;
+      setInterval(() => {
+        if (currentScene !== 0 || document.hidden) return;
+        secAngle = (secAngle + 6) % 360;
+        secHand.setAttribute("transform", `rotate(${secAngle} 60 60)`);
+      }, 1000);
+    }
+
+    /* =====================================================================
+       SCENE 2: COUNTDOWN TO MIDNIGHT
+       ===================================================================== */
+    let countdownTimer = null;
+    let countdownLeft = GIFT_DATA.countdownSeconds;
+    const RING_LEN = 615.75;
+
+    function startCountdown() {
+      stopCountdown();
+      const total = Math.max(3, Number(GIFT_DATA.countdownSeconds) || 6);
+      countdownLeft = total;
+      renderCountdown(total);
+
+      countdownTimer = setInterval(() => {
+        countdownLeft--;
+        if (countdownLeft <= 0) {
+          stopCountdown();
+          finishCountdown();
+        } else {
+          renderCountdown(total);
+        }
+      }, 1000);
+    }
+
+    function stopCountdown() {
+      if (countdownTimer) {
+        clearInterval(countdownTimer);
+        countdownTimer = null;
+      }
+    }
+
+    function renderCountdown(total) {
+      const numEl = document.getElementById("countdown-num");
+      const ringEl = document.getElementById("ring-progress");
+      numEl.textContent = countdownLeft;
+      numEl.classList.remove("pop");
+      void numEl.offsetWidth;
+      numEl.classList.add("pop");
+      const progress = (total - countdownLeft) / total;
+      ringEl.style.strokeDashoffset = String(RING_LEN * (1 - progress));
+    }
+
+    function finishCountdown() {
+      const ringEl = document.getElementById("ring-progress");
+      ringEl.style.strokeDashoffset = String(RING_LEN);
+      document.getElementById("countdown-num").textContent = "0";
+      launchCornerConfetti();
+      goToScene(2);
+    }
+
+    document.getElementById("start-countdown-btn").addEventListener("click", () => goToScene(1));
+    document.getElementById("countdown-tap").addEventListener("click", () => {
+      if (currentScene !== 1) return;
+      stopCountdown();
+      finishCountdown();
+    });
+    document.getElementById("countdown-tap").addEventListener("keydown", e => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        stopCountdown();
+        finishCountdown();
+      }
+    });
+    document.getElementById("countdown-skip-hint").addEventListener("click", () => {
+      if (currentScene !== 1) return;
+      stopCountdown();
+      finishCountdown();
+    });
+
+    /* =====================================================================
+       SCENE 4: TEAR-OFF 2026 CALENDAR DECK + SWIPE + LIGHTBOX
+       ===================================================================== */
+    let tornCount = 0;
+
+    function buildCalendarDeck() {
+      const stage = document.getElementById("calendar-stage");
+      stage.querySelectorAll(".paper-sheet").forEach(el => el.remove());
+      tornCount = 0;
+
+      const total = GIFT_DATA.memories.length;
+      // Render in reverse order so memory[0] sits on top
+      for (let i = total - 1; i >= 0; i--) {
+        const mem = GIFT_DATA.memories[i];
+        const sheet = document.createElement("article");
+        sheet.className = "paper-sheet";
+        sheet.dataset.idx = String(i);
+        const tilt = (i % 2 === 0 ? -1 : 1) * i * 1.6;
+        const offset = i * 4;
+        sheet.style.transform = `translateY(${offset}px) rotate(${tilt}deg)`;
+        sheet.style.zIndex = String(total - i + 1);
+
+        // Spiral rings
+        const rings = document.createElement("div");
+        rings.className = "paper-rings";
+        rings.setAttribute("aria-hidden", "true");
+        for (let r = 0; r < 6; r++) {
+          const ring = document.createElement("span");
+          ring.className = "paper-ring";
+          rings.appendChild(ring);
+        }
+
+        const monthRow = document.createElement("div");
+        monthRow.className = "paper-month-row";
+        const mName = document.createElement("span");
+        mName.textContent = mem.month;
+        const mNum = document.createElement("span");
+        mNum.textContent = `${i + 1} / ${total}`;
+        monthRow.append(mName, mNum);
+
+        const photo = document.createElement("div");
+        photo.className = "paper-photo";
+        if (mem.photo && mem.photo.trim()) {
+          const img = document.createElement("img");
+          img.src = mem.photo.trim();
+          img.alt = `${mem.month}: ${mem.text}`;
+          img.addEventListener("error", () => renderCalendarPlaceholder(photo, mem, i));
+          photo.classList.add("has-photo");
+          photo.appendChild(img);
+          photo.addEventListener("click", () => openLightbox(mem.photo.trim(), `${mem.month}: ${mem.text}`));
+        } else {
+          renderCalendarPlaceholder(photo, mem, i);
+        }
+
+        const cap = document.createElement("p");
+        cap.className = "paper-caption";
+        appendTextOrPlaceholder(cap, mem.text);
+
+        sheet.append(rings, monthRow, photo, cap);
+        attachSwipe(sheet);
+        stage.appendChild(sheet);
+      }
+      updateDeckUI();
+    }
+
+    function renderCalendarPlaceholder(photo, mem, i) {
+      photo.innerHTML = "";
+      photo.classList.remove("has-photo");
+      const icon = document.createElement("div");
+      icon.innerHTML = `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4f5fa8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>`;
+      const lbl = document.createElement("span");
+      lbl.className = "paper-photo-label";
+      lbl.textContent = mem.photoLabel || `Photo ${i + 1}`;
+      const hint = document.createElement("span");
+      hint.className = "paper-photo-hint";
+      hint.textContent = mem.photoHint || `Add photo in GIFT_DATA.memories[${i}].photo`;
+      photo.append(icon, lbl, hint);
+    }
+
+    function tearTopPage(direction = "right") {
+      const sheets = [...document.querySelectorAll(".paper-sheet:not(.torn-out):not(.torn-out-left)")];
+      if (sheets.length === 0) return;
+      const top = sheets.sort((a, b) => Number(a.dataset.idx) - Number(b.dataset.idx))[0];
+      top.classList.add(direction === "left" ? "torn-out-left" : "torn-out");
+      tornCount++;
+      updateDeckUI();
+    }
+
+    function updateDeckUI() {
+      const total = GIFT_DATA.memories.length;
+      const left = total - tornCount;
+      const controls = document.getElementById("deck-controls");
+      const btn = document.getElementById("tear-page-btn");
+      if (left <= 0) {
+        controls.style.opacity = "0";
+        controls.style.pointerEvents = "none";
+      } else {
+        controls.style.opacity = "1";
+        controls.style.pointerEvents = "auto";
+        btn.textContent = left === 1 ? "Tear off last page" : "Tear off a page";
+      }
+    }
+
+    function attachSwipe(sheet) {
+      let startX = 0;
+      let dragging = false;
+      sheet.addEventListener("pointerdown", e => {
+        if (e.target.closest(".paper-photo.has-photo")) return;
+        startX = e.clientX;
+        dragging = true;
+      });
+      sheet.addEventListener("pointerup", e => {
+        if (!dragging) return;
+        dragging = false;
+        const dx = e.clientX - startX;
+        if (Math.abs(dx) > 65) {
+          tearTopPage(dx < 0 ? "left" : "right");
+        }
+      });
+      sheet.addEventListener("pointercancel", () => { dragging = false; });
+    }
+
+    document.getElementById("tear-page-btn").addEventListener("click", () => tearTopPage("right"));
+    document.getElementById("rewind-deck-btn").addEventListener("click", buildCalendarDeck);
+
+    // Lightbox
+    const lightbox = document.getElementById("lightbox");
+    function openLightbox(src, caption) {
+      document.getElementById("lightbox-img").src = src;
+      document.getElementById("lightbox-caption").textContent = caption;
+      lightbox.classList.add("open");
+    }
+    document.getElementById("lightbox-close").addEventListener("click", () => lightbox.classList.remove("open"));
+    lightbox.addEventListener("click", e => {
+      if (e.target === lightbox) lightbox.classList.remove("open");
+    });
+
+    /* =====================================================================
+       SCENE 5: SEALED ENVELOPE
+       ===================================================================== */
+    const envelopeEl = document.getElementById("envelope");
+    const letterCard = document.getElementById("letter-card");
+    const toggleLetterBtn = document.getElementById("toggle-letter-btn");
+
+    function setEnvelopeOpen(open) {
+      envelopeEl.classList.toggle("is-open", open);
+      letterCard.classList.toggle("is-open", open);
+      envelopeEl.setAttribute("aria-expanded", String(open));
+      letterCard.setAttribute("aria-hidden", String(!open));
+      toggleLetterBtn.textContent = open ? "Fold envelope closed" : "Open envelope";
+      if (open) {
+        setTimeout(() => letterCard.scrollIntoView({ behavior: "smooth", block: "nearest" }), 260);
+      }
+    }
+
+    envelopeEl.addEventListener("click", () => setEnvelopeOpen(!envelopeEl.classList.contains("is-open")));
+    envelopeEl.addEventListener("keydown", e => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        setEnvelopeOpen(!envelopeEl.classList.contains("is-open"));
+      }
+    });
+    toggleLetterBtn.addEventListener("click", () => setEnvelopeOpen(!envelopeEl.classList.contains("is-open")));
+
+    /* =====================================================================
+       NAVIGATION, STEPPER & OPENED-CHAPTER TRACKING
+       ===================================================================== */
+    const STORAGE_KEY = "ny2027_ref_opened_scenes";
+    let currentScene = 0;
+    let isTransitioning = false;
+    let openedScenes = loadOpened();
+
+    function loadOpened() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        const arr = raw ? JSON.parse(raw) : [0];
+        const s = new Set(arr.filter(n => n >= 0 && n < CHAPTERS.length));
+        s.add(0);
+        return s;
+      } catch {
+        return new Set([0]);
+      }
+    }
+
+    function saveOpened() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...openedScenes])); } catch { }
+    }
+
+    function renderNavigation() {
+      document.getElementById("prev-btn").disabled = currentScene <= 0;
+      document.getElementById("next-btn").disabled = currentScene >= CHAPTERS.length - 1;
+      document.getElementById("chapters-count").textContent = `${openedScenes.size} / ${CHAPTERS.length}`;
+      document.getElementById("chapters-progress-note").textContent = `${openedScenes.size} of ${CHAPTERS.length} opened`;
+
+      const dotsWrap = document.getElementById("step-dots");
+      dotsWrap.innerHTML = "";
+      CHAPTERS.forEach((name, idx) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = "step-dot";
+        dot.setAttribute("aria-label", `Go to ${name}`);
+        if (openedScenes.has(idx)) dot.classList.add("is-opened");
+        if (idx === currentScene) dot.classList.add("is-current");
+        dot.addEventListener("click", () => goToScene(idx));
+        dotsWrap.appendChild(dot);
+      });
+
+      const list = document.getElementById("chapters-list");
+      list.innerHTML = "";
+      CHAPTERS.forEach((name, idx) => {
+        const item = document.createElement("button");
+        item.type = "button";
+        item.className = "chapter-item";
+        if (idx === currentScene) item.classList.add("is-current");
+        if (openedScenes.has(idx)) item.classList.add("is-opened");
+
+        const left = document.createElement("span");
+        left.className = "chapter-left";
+        const num = document.createElement("span");
+        num.className = "chapter-num";
+        num.textContent = String(idx + 1);
+        const label = document.createElement("span");
+        label.textContent = name;
+        left.append(num, label);
+
+        const st = document.createElement("span");
+        st.className = "chapter-status";
+        st.textContent = idx === currentScene ? "Now" : openedScenes.has(idx) ? "Opened" : "New";
+
+        item.append(left, st);
+        item.addEventListener("click", () => {
+          closeChapters();
+          goToScene(idx);
+        });
+        list.appendChild(item);
+      });
+    }
+
+    function goToScene(idx) {
+      const target = Math.max(0, Math.min(CHAPTERS.length - 1, Number(idx)));
+      if (isTransitioning || target === currentScene) return;
+      isTransitioning = true;
+
+      if (currentScene === 1) stopCountdown();
+
+      const fromEl = document.getElementById(`scene-${currentScene}`);
+      const toEl = document.getElementById(`scene-${target}`);
+
+      fromEl.classList.add("leaving");
+      fromEl.classList.remove("active");
+
+      setTimeout(() => {
+        fromEl.classList.remove("leaving");
+        currentScene = target;
+        openedScenes.add(target);
+        saveOpened();
+        toEl.classList.add("active");
+        renderNavigation();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+
+        if (target === 1) {
+          startCountdown();
+        }
+        if (target === 5) {
+          document.body.classList.add("mode-skyline");
+          startFireworks();
+        } else {
+          document.body.classList.remove("mode-skyline");
+          stopFireworks();
+        }
+
+        setTimeout(() => { isTransitioning = false; }, 110);
+      }, 220);
+    }
+
+    function bindNav() {
+      document.getElementById("prev-btn").addEventListener("click", () => goToScene(currentScene - 1));
+      document.getElementById("next-btn").addEventListener("click", () => goToScene(currentScene + 1));
+      document.querySelectorAll("[data-go]").forEach(btn => {
+        btn.addEventListener("click", () => goToScene(Number(btn.dataset.go)));
+      });
+
+      const overlay = document.getElementById("chapters-overlay");
+      document.getElementById("chapters-btn").addEventListener("click", () => overlay.classList.add("open"));
+      document.getElementById("chapters-close").addEventListener("click", closeChapters);
+      overlay.addEventListener("click", e => { if (e.target === overlay) closeChapters(); });
+
+      document.getElementById("reset-progress-btn").addEventListener("click", () => {
+        openedScenes = new Set([currentScene]);
+        saveOpened();
+        renderNavigation();
+      });
+
+      document.addEventListener("keydown", e => {
+        if (e.key === "Escape") {
+          closeChapters();
+          lightbox.classList.remove("open");
+        }
+      });
+    }
+
+    function closeChapters() {
+      document.getElementById("chapters-overlay").classList.remove("open");
+    }
+
+    /* =====================================================================
+       CONFETTI ENGINE
+       ===================================================================== */
+    const confettiCanvas = document.getElementById("confetti-canvas");
+    const cCtx = confettiCanvas.getContext("2d");
+    let confettiPieces = [];
+    let confettiRaf = null;
+
+    function burstConfetti(x, y, count = 80, palette = ["#ffe194", "#f4c762", "#ff8fa3", "#c2b0ff", "#ffffff"]) {
+      for (let i = 0; i < count; i++) {
+        const angle = Math.random() * Math.PI * 2;
+        const speed = Math.random() * 8.5 + 3.2;
+        confettiPieces.push({
+          x, y,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed - (Math.random() * 5 + 2),
+          size: Math.random() * 7 + 4,
+          color: palette[Math.floor(Math.random() * palette.length)],
+          rot: Math.random() * 360,
+          rotV: (Math.random() - 0.5) * 14,
+          life: 0,
+          maxLife: Math.random() * 65 + 90
+        });
+      }
+      if (!confettiRaf) animateConfetti();
+    }
+
+    function launchCornerConfetti(perSide = 75) {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      burstConfetti(w * 0.08, h * 0.85, perSide);
+      burstConfetti(w * 0.92, h * 0.85, perSide);
+      setTimeout(() => burstConfetti(w * 0.5, h * 0.35, 55), 240);
+    }
+
+    function animateConfetti() {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      cCtx.clearRect(0, 0, w, h);
+
+      confettiPieces = confettiPieces.filter(p => {
+        p.life++;
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.2;
+        p.vx *= 0.985;
+        p.rot += p.rotV;
+        const alpha = Math.max(0, 1 - Math.pow(p.life / p.maxLife, 2));
+
+        cCtx.save();
+        cCtx.globalAlpha = alpha;
+        cCtx.translate(p.x, p.y);
+        cCtx.rotate((p.rot * Math.PI) / 180);
+        cCtx.fillStyle = p.color;
+        cCtx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
+        cCtx.restore();
+        return p.life < p.maxLife && p.y < h + 40;
+      });
+
+      if (confettiPieces.length > 0) {
+        confettiRaf = requestAnimationFrame(animateConfetti);
+      } else {
+        cCtx.clearRect(0, 0, w, h);
+        confettiRaf = null;
+      }
+    }
+
+    /* =====================================================================
+       FIREWORKS ENGINE (SCENE 7 SKYLINE)
+       ===================================================================== */
+    const fwCanvas = document.getElementById("fireworks-canvas");
+    const fCtx = fwCanvas.getContext("2d");
+    let rockets = [];
+    let sparks = [];
+    let fwRaf = null;
+    let fwInterval = null;
+    const fwPalette = ["#ffe29a", "#f4c762", "#ff9eb1", "#c2b0ff", "#8ecae6", "#ffffff"];
+
+    function spawnRocket(targetX, targetY) {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      const tx = targetX !== undefined ? targetX : Math.random() * w * 0.78 + w * 0.11;
+      const ty = targetY !== undefined ? targetY : Math.random() * h * 0.36 + h * 0.1;
+      const startX = tx + (Math.random() * 80 - 40);
+      const speed = 10 + Math.random() * 3.5;
+      const ang = Math.atan2(ty - (h * 0.88), tx - startX);
+      rockets.push({
+        x: startX, y: h * 0.88, ty,
+        vx: Math.cos(ang) * speed,
+        vy: Math.sin(ang) * speed,
+        color: fwPalette[Math.floor(Math.random() * fwPalette.length)],
+        trail: []
+      });
+    }
+
+    function explode(x, y, baseColor) {
+      const count = 60 + Math.floor(Math.random() * 24);
+      const accent = fwPalette[Math.floor(Math.random() * fwPalette.length)];
+      for (let i = 0; i < count; i++) {
+        const ang = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.16;
+        const spd = Math.random() * 4.8 + 1.3;
+        sparks.push({
+          x, y, px: x, py: y,
+          vx: Math.cos(ang) * spd,
+          vy: Math.sin(ang) * spd,
+          color: i % 3 === 0 ? accent : baseColor,
+          alpha: 1,
+          decay: Math.random() * 0.015 + 0.01,
+          size: Math.random() * 2.2 + 1.1
+        });
+      }
+    }
+
+    function animateFireworks() {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      fCtx.globalCompositeOperation = "destination-out";
+      fCtx.fillStyle = "rgba(0,0,0,0.22)";
+      fCtx.fillRect(0, 0, w, h);
+      fCtx.globalCompositeOperation = "lighter";
+
+      rockets = rockets.filter(r => {
+        r.trail.push({ x: r.x, y: r.y });
+        if (r.trail.length > 6) r.trail.shift();
+        r.x += r.vx;
+        r.y += r.vy;
+        r.vy += 0.055;
+
+        fCtx.beginPath();
+        r.trail.forEach((pt, idx) => idx === 0 ? fCtx.moveTo(pt.x, pt.y) : fCtx.lineTo(pt.x, pt.y));
+        fCtx.strokeStyle = r.color;
+        fCtx.lineWidth = 2;
+        fCtx.stroke();
+
+        if (r.y <= r.ty || r.vy >= -0.6) {
+          explode(r.x, r.y, r.color);
+          return false;
+        }
+        return true;
+      });
+
+      sparks = sparks.filter(s => {
+        s.px = s.x; s.py = s.y;
+        s.x += s.vx; s.y += s.vy;
+        s.vx *= 0.975; s.vy *= 0.975; s.vy += 0.045;
+        s.alpha -= s.decay;
+        if (s.alpha <= 0) return false;
+        fCtx.save();
+        fCtx.globalAlpha = s.alpha;
+        fCtx.strokeStyle = s.color;
+        fCtx.lineWidth = s.size;
+        fCtx.lineCap = "round";
+        fCtx.beginPath();
+        fCtx.moveTo(s.px, s.py);
+        fCtx.lineTo(s.x, s.y);
+        fCtx.stroke();
+        fCtx.restore();
+        return true;
+      });
+
+      fwRaf = requestAnimationFrame(animateFireworks);
+    }
+
+    function launchFinale() {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      [0.2, 0.5, 0.8].forEach((rx, i) => {
+        setTimeout(() => spawnRocket(w * rx, h * (0.16 + Math.random() * 0.14)), i * 240);
+      });
+    }
+
+    function startFireworks() {
+      if (fwRaf) return;
+      launchFinale();
+      fwRaf = requestAnimationFrame(animateFireworks);
+      fwInterval = setInterval(() => {
+        if (document.hidden) return;
+        spawnRocket();
+        if (Math.random() < 0.45) setTimeout(spawnRocket, 340);
+      }, 1550);
+    }
+
+    function stopFireworks() {
+      if (fwRaf) cancelAnimationFrame(fwRaf);
+      fwRaf = null;
+      if (fwInterval) clearInterval(fwInterval);
+      fwInterval = null;
+      rockets = [];
+      sparks = [];
+      fCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+    }
+
+    document.addEventListener("pointerdown", e => {
+      if (currentScene !== 5) return;
+      if (e.target.closest("button, a, .bottom-nav, .chapters-overlay")) return;
+      spawnRocket(e.clientX, e.clientY);
+    });
+    document.getElementById("finale-burst-btn").addEventListener("click", launchFinale);
+
+    /* =====================================================================
+       RESIZE & BOOT
+       ===================================================================== */
+    function resizeCanvas(canvas) {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = window.innerWidth * dpr;
+      canvas.height = window.innerHeight * dpr;
+      canvas.style.width = `${window.innerWidth}px`;
+      canvas.style.height = `${window.innerHeight}px`;
+      canvas.getContext("2d").setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function handleResize() {
+      resizeCanvas(confettiCanvas);
+      resizeCanvas(fwCanvas);
+    }
+
+    /* =====================================================================
+       BACKGROUND MUSIC CONTROLLER
+       ===================================================================== */
+    function initMusic() {
+      const audio = document.getElementById("bg-music");
+      const btn = document.getElementById("music-btn");
+      const label = document.getElementById("music-label");
+      if (!audio || !btn) return;
+
+      let userPaused = false;
+      let fadeTimer = null;
+
+      function updateUI(playing) {
+        btn.classList.toggle("is-playing", playing);
+        btn.setAttribute("aria-pressed", String(playing));
+        label.textContent = playing ? "Music on" : "Play music";
+      }
+
+      function fadeInAudio() {
+        clearInterval(fadeTimer);
+        audio.volume = 0;
+        fadeTimer = setInterval(() => {
+          if (audio.paused) {
+            clearInterval(fadeTimer);
+            return;
+          }
+          if (audio.volume < 0.62) {
+            audio.volume = Math.min(0.65, audio.volume + 0.05);
+          } else {
+            audio.volume = 0.65;
+            clearInterval(fadeTimer);
+          }
+        }, 80);
+      }
+
+      function tryStartMusic() {
+        if (userPaused || !audio.paused) return;
+        audio.play().then(() => {
+          fadeInAudio();
+          updateUI(true);
+        }).catch(() => {
+          /* browser waiting for direct gesture */
+        });
+      }
+
+      btn.addEventListener("click", e => {
+        e.stopPropagation();
+        if (audio.paused) {
+          userPaused = false;
+          audio.play().then(() => {
+            fadeInAudio();
+            updateUI(true);
+          }).catch(() => { });
+        } else {
+          userPaused = true;
+          clearInterval(fadeTimer);
+          audio.pause();
+          updateUI(false);
+        }
+      });
+
+      // Start smoothly on first tap/click/key anywhere
+      const onFirstGesture = () => {
+        tryStartMusic();
+        if (!audio.paused) {
+          document.removeEventListener("pointerdown", onFirstGesture);
+          document.removeEventListener("keydown", onFirstGesture);
+        }
+      };
+      document.addEventListener("pointerdown", onFirstGesture);
+      document.addEventListener("keydown", onFirstGesture);
+      audio.addEventListener("play", () => updateUI(true));
+      audio.addEventListener("pause", () => updateUI(false));
+    }
+
+    window.addEventListener("resize", handleResize);
+    handleResize();
+    initStars();
+    buildSkyline();
+    initClock();
+    hydrateContent();
+    bindNav();
+    renderNavigation();
+    initMusic();
+  </script>
+</body>
+
+</html>
